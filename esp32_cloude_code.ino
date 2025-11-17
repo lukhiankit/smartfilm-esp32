@@ -15,7 +15,7 @@
 #define CONFIG_FLAG_ADDR 200
 
 // Access Point Credentials
-const char* ap_ssid = "Shreesha smart film";
+const char* ap_ssid = "ESP32_SmartFilm";
 const char* ap_password = "12345678";
 
 // Web Server
